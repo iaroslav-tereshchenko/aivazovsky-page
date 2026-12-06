@@ -22,5 +22,5 @@ HTML, CSS
 - Working with images (WebP format)
 - Responsive design: the layout adapts to both desktop and mobile screens
 
-![Desktop](screenshots/desktop_view.png)
-![Mobile](screenshots/mobile_view.png)
+![Desktop](screenshots/desktop_view.webp)
+![Mobile](screenshots/mobile_view.webp)
